@@ -34,13 +34,13 @@ async function request(
 }
 
 export const api = {
-  // 🔐 protected
+  //  protected
   get: (endpoint: string, token: string) => request(endpoint, { token }),
 
   delete: (endpoint: string, token: string) =>
     request(endpoint, { method: "DELETE", token }),
 
-  // 🌐 public
+  //  public
   post: (endpoint: string, body: unknown, token?: string) =>
     request(endpoint, { method: "POST", body, token }),
 };

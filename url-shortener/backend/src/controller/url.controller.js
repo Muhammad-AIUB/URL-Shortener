@@ -5,10 +5,10 @@ const { successResponse } = require("../utils/response");
 
 async function createUrl(req, res, next) {
   try {
-    // 🔥 DEBUGGER (REMOVE LATER)
+    
     console.log("REQ BODY:", req.body);
 
-    // ✅ FIXED KEY (MATCH FRONTEND)
+   
     const { original_url } = req.body;
     const userId = req.user.id;
 
